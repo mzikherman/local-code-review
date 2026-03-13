@@ -1,0 +1,11 @@
+model: claude-opus-4-6
+base_branch_candidates: [main, master]
+loop:
+  max_passes: 3
+  stop_on: APPROVE
+review_dir: .claude/reviews
+timeout: 600
+pr:
+  auto_checkout: true        # checkout PR branch automatically
+  max_diff_chars: 100000     # truncate diffs beyond this
+  fetch_linked_issues: true  # follow Fixes #N references
